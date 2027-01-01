@@ -1,10 +1,11 @@
 # Basic-principles-of-universal-transactional-system
 
+
 This is a conceptual description of a universal electronic transactional system which may underlie the concept of demonopolised economy in a way described in Aedificium Humanae Sortis, a.k.a. the Edifice of Human Destiny [1]. 
 
-	We imagine that other transactional systems might emerge which would serve the above purpose. However, any of such systems shall abide by the principles of avoiding any monopolistic propensity, as per the very fundamentals of Aedificium Humanae Sortis, and specifically The Solution for Money part.
+We imagine that other transactional systems might emerge which would serve the above purpose. However, any of such systems shall abide by the principles of avoiding any monopolistic propensity, as per the very fundamentals of Aedificium Humanae Sortis, and specifically The Solution for Money part.
 
-	The aim of this system is to facilitate a free exchange / trading of the results of one's labour and assets.
+The aim of this system is to facilitate a free exchange / trading of the results of one's labour and assets.
 
 
 
@@ -12,15 +13,15 @@ Intro
 
 Aedificium Humanae Sortis states that a free demonopolised economy cannot exist without the demonopolised money creation, i.e. the absolute freedom of money issuance. 
 
-	Recall that money is a promissory note payable to a bearer. Any other promise to deliver something which is bound to certain persons or entities is not money, because it cannot be freely exchanged due to this very binding. Only a promissory note which can be freely exchanged among economic actors can be seen as money. This new transactional system shall allow any promissory note, called 'promesse' in AHS, to be exchanged for any other one, a counter promesse, thus making any promesse money. 
+Recall that money is a promissory note payable to a bearer. Any other promise to deliver something which is bound to certain persons or entities is not money, because it cannot be freely exchanged due to this very binding. Only a promissory note which can be freely exchanged among economic actors can be seen as money. This new transactional system shall allow any promissory note, called 'promesse' in AHS, to be exchanged for any other one, a counter promesse, thus making any promesse money. 
 
-	Currently banks have exclusive rights to issue legislatively protected promesses payable to the bearer – the banknotes and their electronic and other equivalents. This monopoly is being abused to favour only a tiny class of monopoly holders and those granting and insuring this monopoly, while leaving the rest in utterly disadvantaged economic and societal position.
+Currently banks have exclusive rights to issue legislatively protected promesses payable to the bearer – the banknotes and their electronic and other equivalents. This monopoly is being abused to favour only a tiny class of monopoly holders and those granting and insuring this monopoly, while leaving the rest in utterly disadvantaged economic and societal position.
 
-	A prerequisite for a just, peaceful and prosperous society is demonopolised economy, which in turn requires complete demonopolisation of money issuance. Money enables us to exchange something we have for something we want. When everybody is able to issue their own money, there is no role for a greedy middleman possessing the monopoly on money.
+A prerequisite for a just, peaceful and prosperous society is demonopolised economy, which in turn requires complete demonopolisation of money issuance. Money enables us to exchange something we have for something we want. When everybody is able to issue their own money, there is no role for a greedy middleman possessing the monopoly on money.
 
-	Here we describe the working and the basic architecture of a variant of a system intended to give freedom of trading the results of one's labour, or any other productive output, to the producer of these results. 
+Here we describe the working and the basic architecture of a variant of a system intended to give freedom of trading the results of one's labour, or any other productive output, to the producer of these results. 
 
-	Note that this system principally builds on trust, responsibility and, foremost, reputation. Thus problems like double spending, unforgeability of ledger or heavy grade encryption shall not be staying in the way of light, yet secure, implementation of the system. The vast majority of transactions will be about values the parties involved will be willing to risk; however, the party to such transaction would not be willing to risk its credibility and reputation by stealing value by acting fraudulently. Because reputation will be the most valuable precious currency.
+Note that this system principally builds on trust, responsibility and, foremost, reputation. Thus problems like double spending, unforgeability of ledger or heavy grade encryption shall not be staying in the way of light, yet secure, implementation of the system. The vast majority of transactions will be about values the parties involved will be willing to risk; however, the party to such transaction would not be willing to risk its credibility and reputation by stealing value by acting fraudulently. Because reputation will be the most valuable precious currency.
 
 
 
@@ -571,15 +572,16 @@ Test case deployment
 
 A simple test case may be tried out on a local level where any modest economic activity is taking place. 
 
-	For many years, there have been relatively unsuccessful projects which issued local currencies and let local businesses and individuals buy them at a discount vis-a-vis central bank currency, and then exchange value among the locals using such local currency. The main flaw of this idea is that it just tries to emulate central banking on a lower level, namely they in the same manner issue currencies which are not backed by anything at all. Occasionally this can stimulate the local economy, primarily because its values (goods and services) are being artificially discounted compared to the outside economies; much like a country may devalue its own currency to stimulate export and economic activity, this only helps for a while until other countries start doing the same. 
+For many years, there have been relatively unsuccessful projects which issued local currencies and let local businesses and individuals buy them at a discount vis-a-vis central bank currency, and then exchange value among the locals using such local currency. The main flaw of this idea is that it just tries to emulate central banking on a lower level, namely they in the same manner issue currencies which are not backed by anything at all. Occasionally this can stimulate the local economy, primarily because its values (goods and services) are being artificially discounted compared to the outside economies; much like a country may devalue its own currency to stimulate export and economic activity, this only helps for a while until other countries start doing the same. 
 
-	Another crack in the idea of local currencies is that they always remain tied to the currency of the central bank, and thus do not really solve the problem of decentralisation of money and economy. These local currencies are only putting a thin plaster layer on the rotten facade which is ready to come apart.
+Another crack in the idea of local currencies is that they always remain tied to the currency of the central bank, and thus do not really solve the problem of decentralisation of money and economy. These local currencies are only putting a thin plaster layer on the rotten facade which is ready to come apart.
 
-	The universal transactional system can be tested on the local level where local economic actors can start exchanging value directly with each other. See it as a kind of barter, but on the higher evolutional and technological level. This can be started with one or two trade hubs, with later addition of more hubs if necessary. 
+The universal transactional system can be tested on the local level where local economic actors can start exchanging value directly with each other. See it as a kind of barter, but on the higher evolutional and technological level. This can be started with one or two trade hubs, with later addition of more hubs if necessary. 
 
-	The local transactional system will not only support the value exchange on the secluded territory, it will directly allow for flawless intake of value from outside, and seemingly for outwards export of value. The local value exchange can easily spread to include other local economies, or mesh with other local transactional systems without any difficult coupling mechanism. 
+The local transactional system will not only support the value exchange on the secluded territory, it will directly allow for flawless intake of value from outside, and seemingly for outwards export of value. The local value exchange can easily spread to include other local economies, or mesh with other local transactional systems without any difficult coupling mechanism. 
 
-	Thus the universal transactional system does not have to be implemented around the world at once. Instead it can grow organically from one place or many places simultaneously until it covers the world around and any economic actor will be able to transact with any other around the globe.
+Thus the universal transactional system does not have to be implemented around the world at once. Instead it can grow organically from one place or many places simultaneously until it covers the world around and any economic actor will be able to transact with any other around the globe.
+
 
 
 Reference:
